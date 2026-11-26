@@ -3,6 +3,7 @@
 I build apps for the desktop, Android and the web with Tauri v2, Rust, React and
 TypeScript, and tools that give AI agents real data to work with: MCP servers
 and Claude skills. I live in Boise, Idaho, and have been on GitHub since 2010.
+You can find me on [LinkedIn](https://www.linkedin.com/in/mikeherold/).
 
 <p>
   <img alt="Tauri" src="https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=white">
@@ -74,7 +75,7 @@ and Claude skills. I live in Boise, Idaho, and have been on GitHub since 2010.
 - [health-practitioner-sim](https://github.com/BeardedUnicorn/health-practitioner-sim): a training simulator for healthcare communication, with AI-played patients and clients, assessments and a review of each session.
 - [exif-viewer](https://github.com/BeardedUnicorn/exif-viewer): inspect a photo's EXIF metadata, and scan large folders for the best photos by aesthetic score.
 - [etsy-digital-art-packager](https://github.com/BeardedUnicorn/etsy-digital-art-packager): turn one high-resolution image into print-ready crops at standard sizes, with an optional watermark.
-- [KeyboardDojo](https://github.com/BeardedUnicorn/KeyboardDojo): learn keyboard shortcuts for your editor and other apps through lessons and practice.
+- [show-scraper](https://github.com/BeardedUnicorn/show-scraper): collects upcoming shows from Boise-area venue websites and has an LLM draft a Facebook group post for each one.
 
 **AI and agents**
 
@@ -84,25 +85,27 @@ and Claude skills. I live in Boise, Idaho, and have been on GitHub since 2010.
 **Games**
 
 - [BeeKeeper](https://github.com/BeardedUnicorn/BeeKeeper): a cozy strategy sim about managing hives across seasons.
+- [yatzy-coach](https://github.com/BeardedUnicorn/yatzy-coach): a coach for the Word Yatzy word game. It lists the best-scoring words for your rack and which letters to reroll.
 
 **Older**
 
 - [ios-build-versions-python](https://github.com/BeardedUnicorn/ios-build-versions-python): look up an iOS release by its build number (`pip install iosbuildversions`).
 - [SeaOfThievesTrivia](https://github.com/BeardedUnicorn/SeaOfThievesTrivia): a 2019 quiz. Watch a Sea of Thieves clip and pick which outpost it shows.
+- [recipe-franz-google-meet](https://github.com/BeardedUnicorn/recipe-franz-google-meet): a Google Meet recipe for the Franz messaging app.
 
 ### Recently active
 
 <!-- RECENT:START -->
 | Project | What it is | Last push | Latest release |
 |---|---|---|---|
+| [show-scraper](https://github.com/BeardedUnicorn/show-scraper) | A desktop app that scrapes Boise-area venue listings and has an LLM draft a Facebook group post for each show. | Nov 26, 2026 |  |
 | [ios-build-versions-python](https://github.com/BeardedUnicorn/ios-build-versions-python) | A library which can be used to look up more information about an iOS release, using its build number. | Nov 26, 2026 | [v0.0.2](https://github.com/BeardedUnicorn/ios-build-versions-python/releases/tag/v0.0.2) |
-| [grovelog](https://github.com/BeardedUnicorn/grovelog) | Multi-tenant SaaS for gardeners: plan plantings, log the season, analyze yield. Scaffolding only so far. | Nov 26, 2026 |  |
 | [StableMCP](https://github.com/BeardedUnicorn/StableMCP) | An MCP server that generates images with Stable Diffusion XL and returns the one with the best aesthetic score. | Nov 26, 2026 |  |
 | [RepoMuse](https://github.com/BeardedUnicorn/RepoMuse) | A desktop app that scans a folder of code projects, summarizes each one and suggests what to build next with an OpenAI-compatible API. | Nov 26, 2026 |  |
 | [MineRoku](https://github.com/BeardedUnicorn/MineRoku) | Roku remote for macOS, Windows and Android: device discovery, app launcher with favorites, keyboard shortcuts, and an Android home-screen widget and lock-screen controls. Built with Tauri, Rust and React. | Nov 26, 2026 | [v1.0.0](https://github.com/BeardedUnicorn/MineRoku/releases/tag/v1.0.0) |
 | [taskmint](https://github.com/BeardedUnicorn/taskmint) | A time tracker and earnings ledger for the desktop, Android and the web: work sessions, hourly rates and payouts. Tauri, React, Rust. | Nov 26, 2026 | [v4.15.1](https://github.com/BeardedUnicorn/taskmint/releases/tag/v4.15.1) |
 | [SeaOfThievesTrivia](https://github.com/BeardedUnicorn/SeaOfThievesTrivia) | A 2019 React quiz: watch a Sea of Thieves gameplay clip and pick which of six outposts it shows. | Nov 26, 2026 |  |
-| [ApiarySim](https://github.com/BeardedUnicorn/ApiarySim) | Early React Native prototype of a beekeeping sim: pick a hive, frame type and queen, then tend one colony. | Nov 26, 2026 |  |
+| [yatzy-coach](https://github.com/BeardedUnicorn/yatzy-coach) | Desktop coach for the Word Yatzy word game: the best-scoring words for your rack and which letters to reroll. | Nov 26, 2026 |  |
 <!-- RECENT:END -->
 
 <sub>This list updates itself daily from my public repositories.</sub>
