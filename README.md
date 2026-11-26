@@ -95,12 +95,14 @@ and Claude skills. I live in Boise, Idaho, and have been on GitHub since 2010.
 <!-- RECENT:START -->
 | Project | What it is | Last push | Latest release |
 |---|---|---|---|
-| [TowerProSkill](https://github.com/BeardedUnicorn/TowerProSkill) | Pro-level coach skill for The Tower – Idle Tower Defense. Reads your tool_export.json via the TheTowerSDK MCP server and recommends your next steps. | Nov 26, 2026 | [v1.2.0](https://github.com/BeardedUnicorn/TowerProSkill/releases/tag/v1.2.0) |
-| [MineRoku](https://github.com/BeardedUnicorn/MineRoku) | Roku remote for macOS, Windows and Android: device discovery, app launcher with favorites, keyboard shortcuts, and an Android home-screen widget and lock-screen controls. Built with Tauri, Rust and React. | Nov 25, 2026 | [v1.0.0](https://github.com/BeardedUnicorn/MineRoku/releases/tag/v1.0.0) |
-| [BudgetMint](https://github.com/BeardedUnicorn/BudgetMint) |  | Nov 25, 2026 | [v2.11.0](https://github.com/BeardedUnicorn/BudgetMint/releases/tag/v2.11.0) |
-| [taskmint](https://github.com/BeardedUnicorn/taskmint) | A desktop time tracker and earnings ledger for tracking work sessions, hourly rates, and payouts. Built with Tauri, React, and TypeScript. | Nov 24, 2026 | [v4.15.1](https://github.com/BeardedUnicorn/taskmint/releases/tag/v4.15.1) |
-| [GloveBox](https://github.com/BeardedUnicorn/GloveBox) | Learn to glove: a webcam light-show trainer for LED glove flow. Animated fingertip targets, live hit scoring and progression. Tauri v2 + React with on-device hand and LED tracking. | Nov 24, 2026 | [v1.3.0](https://github.com/BeardedUnicorn/GloveBox/releases/tag/v1.3.0) |
-| [BeeKeeper](https://github.com/BeardedUnicorn/BeeKeeper) | A cozy strategy sim about managing hives across seasons. | Oct 24, 2026 |  |
+| [ios-build-versions-python](https://github.com/BeardedUnicorn/ios-build-versions-python) | A library which can be used to look up more information about an iOS release, using its build number. | Nov 26, 2026 | [v0.0.2](https://github.com/BeardedUnicorn/ios-build-versions-python/releases/tag/v0.0.2) |
+| [grovelog](https://github.com/BeardedUnicorn/grovelog) | Multi-tenant SaaS for gardeners: plan plantings, log the season, analyze yield. Scaffolding only so far. | Nov 26, 2026 |  |
+| [StableMCP](https://github.com/BeardedUnicorn/StableMCP) | An MCP server that generates images with Stable Diffusion XL and returns the one with the best aesthetic score. | Nov 26, 2026 |  |
+| [RepoMuse](https://github.com/BeardedUnicorn/RepoMuse) | A desktop app that scans a folder of code projects, summarizes each one and suggests what to build next with an OpenAI-compatible API. | Nov 26, 2026 |  |
+| [MineRoku](https://github.com/BeardedUnicorn/MineRoku) | Roku remote for macOS, Windows and Android: device discovery, app launcher with favorites, keyboard shortcuts, and an Android home-screen widget and lock-screen controls. Built with Tauri, Rust and React. | Nov 26, 2026 | [v1.0.0](https://github.com/BeardedUnicorn/MineRoku/releases/tag/v1.0.0) |
+| [taskmint](https://github.com/BeardedUnicorn/taskmint) | A time tracker and earnings ledger for the desktop, Android and the web: work sessions, hourly rates and payouts. Tauri, React, Rust. | Nov 26, 2026 | [v4.15.1](https://github.com/BeardedUnicorn/taskmint/releases/tag/v4.15.1) |
+| [SeaOfThievesTrivia](https://github.com/BeardedUnicorn/SeaOfThievesTrivia) | A 2019 React quiz: watch a Sea of Thieves gameplay clip and pick which of six outposts it shows. | Nov 26, 2026 |  |
+| [ApiarySim](https://github.com/BeardedUnicorn/ApiarySim) | Early React Native prototype of a beekeeping sim: pick a hive, frame type and queen, then tend one colony. | Nov 26, 2026 |  |
 <!-- RECENT:END -->
 
 <sub>This list updates itself daily from my public repositories.</sub>
