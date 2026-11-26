@@ -96,16 +96,14 @@ You can find me on [LinkedIn](https://www.linkedin.com/in/mikeherold/).
 ### Recently active
 
 <!-- RECENT:START -->
-| Project | What it is | Last push | Latest release |
-|---|---|---|---|
-| [show-scraper](https://github.com/BeardedUnicorn/show-scraper) | A desktop app that scrapes Boise-area venue listings and has an LLM draft a Facebook group post for each show. | Nov 26, 2026 |  |
-| [ios-build-versions-python](https://github.com/BeardedUnicorn/ios-build-versions-python) | A library which can be used to look up more information about an iOS release, using its build number. | Nov 26, 2026 | [v0.0.2](https://github.com/BeardedUnicorn/ios-build-versions-python/releases/tag/v0.0.2) |
-| [StableMCP](https://github.com/BeardedUnicorn/StableMCP) | An MCP server that generates images with Stable Diffusion XL and returns the one with the best aesthetic score. | Nov 26, 2026 |  |
-| [RepoMuse](https://github.com/BeardedUnicorn/RepoMuse) | A desktop app that scans a folder of code projects, summarizes each one and suggests what to build next with an OpenAI-compatible API. | Nov 26, 2026 |  |
-| [MineRoku](https://github.com/BeardedUnicorn/MineRoku) | Roku remote for macOS, Windows and Android: device discovery, app launcher with favorites, keyboard shortcuts, and an Android home-screen widget and lock-screen controls. Built with Tauri, Rust and React. | Nov 26, 2026 | [v1.0.0](https://github.com/BeardedUnicorn/MineRoku/releases/tag/v1.0.0) |
-| [taskmint](https://github.com/BeardedUnicorn/taskmint) | A time tracker and earnings ledger for the desktop, Android and the web: work sessions, hourly rates and payouts. Tauri, React, Rust. | Nov 26, 2026 | [v4.15.1](https://github.com/BeardedUnicorn/taskmint/releases/tag/v4.15.1) |
-| [SeaOfThievesTrivia](https://github.com/BeardedUnicorn/SeaOfThievesTrivia) | A 2019 React quiz: watch a Sea of Thieves gameplay clip and pick which of six outposts it shows. | Nov 26, 2026 |  |
-| [yatzy-coach](https://github.com/BeardedUnicorn/yatzy-coach) | Desktop coach for the Word Yatzy word game: the best-scoring words for your rack and which letters to reroll. | Nov 26, 2026 |  |
+| Project | What it is | Last commit | Commits (60 days) | Latest release |
+|---|---|---|---|---|
+| [MineRoku](https://github.com/BeardedUnicorn/MineRoku) | Roku remote for macOS, Windows and Android: device discovery, app launcher with favorites, keyboard shortcuts, and an Android home-screen widget and lock-screen controls. Built with Tauri, Rust and React. | Nov 26, 2026 | 62 | [v1.0.0](https://github.com/BeardedUnicorn/MineRoku/releases/tag/v1.0.0) |
+| [taskmint](https://github.com/BeardedUnicorn/taskmint) | A time tracker and earnings ledger for the desktop, Android and the web: work sessions, hourly rates and payouts. Tauri, React, Rust. | Nov 26, 2026 | 100+ | [v4.15.1](https://github.com/BeardedUnicorn/taskmint/releases/tag/v4.15.1) |
+| [TowerProSkill](https://github.com/BeardedUnicorn/TowerProSkill) | Pro-level coach skill for The Tower – Idle Tower Defense. Reads your tool_export.json via the TheTowerSDK MCP server and recommends your next steps. | Nov 26, 2026 | 12 | [v1.2.0](https://github.com/BeardedUnicorn/TowerProSkill/releases/tag/v1.2.0) |
+| [GloveBox](https://github.com/BeardedUnicorn/GloveBox) | Learn to glove: a webcam light-show trainer for LED glove flow. Animated fingertip targets, live hit scoring and progression. Tauri v2 + React with on-device hand and LED tracking. | Nov 24, 2026 | 35 | [v1.3.0](https://github.com/BeardedUnicorn/GloveBox/releases/tag/v1.3.0) |
+| [BudgetMint](https://github.com/BeardedUnicorn/BudgetMint) | A bill tracker and cash-flow forecast for the desktop, Android and the web, and TaskMint's companion. Tauri, React, Rust. | Nov 18, 2026 | 100+ | [v2.11.0](https://github.com/BeardedUnicorn/BudgetMint/releases/tag/v2.11.0) |
+| [BeeKeeper](https://github.com/BeardedUnicorn/BeeKeeper) | A cozy strategy sim about managing hives across seasons. | Oct 24, 2026 | 5 |  |
 <!-- RECENT:END -->
 
 <sub>This list updates itself daily from my public repositories.</sub>
