@@ -98,6 +98,7 @@ You can find me on [LinkedIn](https://www.linkedin.com/in/mikeherold/).
 <!-- RECENT:START -->
 | Project | What it is | Last commit | Commits (60 days) | Latest release |
 |---|---|---|---|---|
+| [TowerCollect](https://github.com/BeardedUnicorn/TowerCollect) | Reads The Tower's Wave Info and STATS panels from screenshots on macOS, wave by wave, with a live terminal dashboard. Companion to TheTowerSDK. | Dec 3, 2026 | 72 |  |
 | [taskmint](https://github.com/BeardedUnicorn/taskmint) | A time tracker and earnings ledger for the desktop, Android and the web: work sessions, hourly rates and payouts. Tauri, React, Rust. | Nov 30, 2026 | 100+ | [v4.18.0](https://github.com/BeardedUnicorn/taskmint/releases/tag/v4.18.0) |
 | [TowerProSkill](https://github.com/BeardedUnicorn/TowerProSkill) | Pro-level coach skill for The Tower – Idle Tower Defense. Reads your tool_export.json via the TheTowerSDK MCP server and recommends your next steps. | Nov 27, 2026 | 14 | [v1.3.0](https://github.com/BeardedUnicorn/TowerProSkill/releases/tag/v1.3.0) |
 | [GloveBox](https://github.com/BeardedUnicorn/GloveBox) | Learn to glove: a webcam light-show trainer for LED glove flow. Animated fingertip targets, live hit scoring and progression. Tauri v2 + React with on-device hand and LED tracking. | Nov 26, 2026 | 36 | [v1.3.0](https://github.com/BeardedUnicorn/GloveBox/releases/tag/v1.3.0) |
